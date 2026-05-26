@@ -4,7 +4,7 @@
             "name": "Default (With Typing Sounds)",
             "author": "Musharraf Omer",
             "description": "The default audio theme package.",
-            "size": "2.91 MB",
+            "size": "3.35 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/Default.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_Default.wav"
@@ -13,7 +13,7 @@
             "name": "Jieshuo Sounds (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (jieshuoSounds)",
-            "size": "3.30 MB",
+            "size": "3.00 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/jieshuoSounds.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_jieshuoSounds.wav"
@@ -22,7 +22,7 @@
             "name": "KF Sounds (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (kf)",
-            "size": "2.90 MB",
+            "size": "2.45 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/kf.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_kf.wav"
@@ -31,7 +31,7 @@
             "name": "navSounds Default (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (default)",
-            "size": "2.94 MB",
+            "size": "2.71 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/navSounds_default.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_navSounds_default.wav"
@@ -40,7 +40,7 @@
             "name": "TalkBack Theme (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (TalkBack)",
-            "size": "2.77 MB",
+            "size": "2.35 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/TalkBack.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_TalkBack.wav"
@@ -49,7 +49,7 @@
             "name": "Classic VoiceOver (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (voiceover)",
-            "size": "2.67 MB",
+            "size": "2.23 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/voiceover.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_voiceover.wav"
@@ -58,7 +58,7 @@
             "name": "VoiceOver iOS 18 (With Typing Sounds)",
             "author": "Unknown",
             "description": "Ported theme from navSounds (VoiceOver_iOS18)",
-            "size": "2.45 MB",
+            "size": "2.01 MB",
             "type": "theme",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/VoiceOver_iOS18.atp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_VoiceOver_iOS18.wav"
@@ -67,7 +67,7 @@
             "name": "[Typing Pack] 1blueSwitch",
             "author": "Unknown",
             "description": "Typing sound pack",
-            "size": "0.62 MB",
+            "size": "1.06 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_1blueSwitch.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_1blueSwitch.wav"
@@ -76,7 +76,7 @@
             "name": "[Typing Pack] 2redSwitch",
             "author": "Unknown",
             "description": "Typing sound pack",
-            "size": "0.57 MB",
+            "size": "0.33 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_2redSwitch.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_2redSwitch.wav"
@@ -85,7 +85,7 @@
             "name": "[Typing Pack] 3brownSwitche",
             "author": "Unknown",
             "description": "Typing sound pack",
-            "size": "0.61 MB",
+            "size": "0.45 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_3brownSwitche.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_3brownSwitche.wav"
@@ -94,7 +94,7 @@
             "name": "[Typing Pack] androidKeyboard1",
             "author": "Google",
             "description": "Typing sound pack",
-            "size": "0.52 MB",
+            "size": "0.10 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_androidKeyboard1.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_androidKeyboard1.wav"
@@ -103,7 +103,7 @@
             "name": "[Typing Pack] androidKeyboard2",
             "author": "Google",
             "description": "Typing sound pack",
-            "size": "0.54 MB",
+            "size": "0.24 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_androidKeyboard2.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_androidKeyboard2.wav"
@@ -112,7 +112,7 @@
             "name": "[Typing Pack] Classic Typewriter",
             "author": "Unknown",
             "description": "Typing sound pack",
-            "size": "0.66 MB",
+            "size": "1.22 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_Classic Typewriter.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_Classic Typewriter.wav"
@@ -121,7 +121,7 @@
             "name": "[Typing Pack] iPhoneKeyboard",
             "author": "Apple",
             "description": "Typing sound pack",
-            "size": "0.49 MB",
+            "size": "0.05 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_iPhoneKeyboard.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_iPhoneKeyboard.wav"
@@ -130,7 +130,7 @@
             "name": "[Typing Pack] Perkins Braill",
             "author": "Unknown",
             "description": "Typing sound pack",
-            "size": "0.90 MB",
+            "size": "2.62 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_Perkins Braill.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_Perkins Braill.wav"
@@ -139,7 +139,7 @@
             "name": "[Typing Pack] samsung1",
             "author": "Samsung",
             "description": "Typing sound pack",
-            "size": "0.49 MB",
+            "size": "0.04 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_samsung1.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_samsung1.wav"
@@ -148,7 +148,7 @@
             "name": "[Typing Pack] samsung2",
             "author": "Samsung",
             "description": "Typing sound pack",
-            "size": "0.52 MB",
+            "size": "0.11 MB",
             "type": "typing_pack",
             "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/typing_samsung2.tsp",
             "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview_typing_samsung2.wav"
