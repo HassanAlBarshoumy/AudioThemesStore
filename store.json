@@ -1,0 +1,12 @@
+{
+  "themes": [
+    {
+      "name": "ثيم تجريبي مع أصوات الكتابة",
+      "author": "Hassan AlBarshoumy",
+      "description": "هذا ثيم تجريبي قمت بإنشائه ورفعه لاختبار المتجر. يحتوي على أصوات عند الكتابة (typing sounds) وأصوات للأزرار. يمكنك استخدام هذا المستودع لاحقاً لرفع ثيماتك الحقيقية.",
+      "size": "2 KB",
+      "url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/Theme1.atp",
+      "preview_url": "https://raw.githubusercontent.com/HassanAlBarshoumy/AudioThemesStore/main/preview.wav"
+    }
+  ]
+}
